@@ -5,8 +5,8 @@ team:
     role: QA 测试
     bio: 专用测试仓库中的虚拟测试资料，不对应真实人员。
     id: d64f2e73-4142-45f0-8081-ecb6edc8e50e
-display-name: GeekathonQA
-cover: https://raw.githubusercontent.com/Ri0n72Y/GeekathonQA/cbfb40741dce5e1178aaf1124a31640b384f3685/cover.jpg
 namespaces:
   channel:
     - qa-test
+display-name: GeekathonQA
+cover: https://raw.githubusercontent.com/Ri0n72Y/GeekathonQA/d7569a7a5006f413e387c536f1a35649f22f9b83/cover.jpg
