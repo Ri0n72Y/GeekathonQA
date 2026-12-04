@@ -1,10 +1,6 @@
 version: 2
 updates: 1
-team:
-  - name: GeekathonQA 测试成员
-    role: QA 已编辑
-    bio: 专用测试仓库中的虚拟测试资料，不对应真实人员。
-    id: d64f2e73-4142-45f0-8081-ecb6edc8e50e
+team: []
 namespaces:
   channel:
     - qa-test
